@@ -1,1 +1,1 @@
-version = 2 (for master)
+version = 3 (resolved: master+feature)
